@@ -1,0 +1,48 @@
+[
+  {
+    "case": 1,
+    "inputs": [
+      4.4,
+      3.0,
+      1.3,
+      0.2
+    ],
+    "known_class": "setosa",
+    "python_prediction": "setosa",
+    "website_result": "Iris setosa",
+    "status": "PASS",
+    "screenshot": "01-setosa.png"
+  },
+  {
+    "case": 2,
+    "inputs": [
+      6.1,
+      3.0,
+      4.9,
+      1.8
+    ],
+    "known_class": "virginica",
+    "python_prediction": "virginica",
+    "website_result": "Iris virginica",
+    "status": "PASS",
+    "screenshot": "02-virginica.png"
+  },
+  {
+    "case": 3,
+    "inputs": [
+      "",
+      "abc",
+      "99",
+      "0.2"
+    ],
+    "expected": "Field-specific errors and no prediction",
+    "website_result": [
+      "Enter a measurement.",
+      "Enter a valid number.",
+      "Enter a value from 1 to 7 cm.",
+      "Prediction paused; no prediction displayed"
+    ],
+    "status": "PASS",
+    "screenshot": "03-invalid.png"
+  }
+]
